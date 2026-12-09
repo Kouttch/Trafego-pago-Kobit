@@ -14,12 +14,12 @@ O endereço nunca muda, só o conteúdo:
 
 | O quê | Arquivo | Link direto (texto puro) |
 |---|---|---|
-| Último relatório diário | `ULTIMO_DIARIO.txt` | https://raw.githubusercontent.com/Kouttch/Trafego-Pago-Kobit/main/ULTIMO_DIARIO.txt |
-| Último relatório semanal | `ULTIMO_SEMANAL.txt` | https://raw.githubusercontent.com/Kouttch/Trafego-Pago-Kobit/main/ULTIMO_SEMANAL.txt |
+| Último relatório diário | `ULTIMO_DIARIO.txt` | https://raw.githubusercontent.com/Kouttch/Trafego-pago-Kobit/main/ULTIMO_DIARIO.txt |
+| Último relatório semanal | `ULTIMO_SEMANAL.txt` | https://raw.githubusercontent.com/Kouttch/Trafego-pago-Kobit/main/ULTIMO_SEMANAL.txt |
 
 Sugestão de horário no Muse: diário às 04:30 todos os dias e semanal às 04:30 na segunda (dá folga para a rotina terminar).
 
-Como o repositório é **privado**, o Muse precisa estar conectado ao GitHub da conta Kouttch (ou usar um token de acesso só de leitura) para abrir esses links.
+Se o repositório for **privado**, o Muse precisa estar conectado ao GitHub da conta Kouttch (ou usar um token de acesso só de leitura) para abrir esses links. Se for público, os links abrem direto, mas qualquer pessoa com o link vê os dados dos clientes.
 
 ## Histórico
 
