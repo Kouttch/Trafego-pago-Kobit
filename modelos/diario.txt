@@ -1,0 +1,45 @@
+☀️ *Relatório Diário – Kobit*
+📆 *Dia analisado:* [DD/MM/AAAA] ([dia da semana])
+
+━━━━━━━━━━━━━━━
+🏢 *[NOME DO CLIENTE]*
+💰 *Investido ontem:* R$ [valor]
+📅 *Investido no mês até agora:* R$ [valor]
+
+📢 *[Nome curto da campanha]*
+🟢 *Status:* Ativo
+
+• [Resultado principal]: [valor]
+• Custo por [resultado]: R$ [valor]
+• Alcance: [valor]
+• Impressões: [valor]
+• Frequência: [valor]
+• Cliques no link: [valor]
+• CPC – Clique no link: R$ [valor]
+• CTR – Taxa de cliques no link: [valor]%
+• CPM: R$ [valor]
+• Valor investido: R$ [valor]
+• Orçamento diário: R$ [valor]
+
+📈 *Comparado com a média dos últimos 7 dias:* [melhor / pior / estável] – [frase curta com o número que mudou]
+
+(repetir o bloco 📢 para cada campanha que gastou no dia)
+
+🧠 *Feedback*
+🟢 *Bom:* [o que está funcionando, com número]
+🔴 *Ruim:* [o que preocupa, com número]
+🛠 *O que fazer:* [ação prática e objetiva]
+💡 *Ideia:* [nova campanha, criativo ou teste, só se fizer sentido]
+
+(repetir o bloco 🏢 para cada cliente)
+
+━━━━━━━━━━━━━━━
+📊 *Resumo do dia*
+
+• Clientes com campanha rodando: [n]
+• Total investido ontem: R$ [valor]
+• Destaque positivo: [campanha + motivo]
+• Ponto de atenção: [campanha + motivo]
+
+⚠ *Alertas* (só se houver)
+• [conta sem pagamento, campanha reprovada, gasto zerado, limite atingido etc.]

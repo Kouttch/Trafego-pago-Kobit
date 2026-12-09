@@ -1,0 +1,47 @@
+Olá! Segue o relatório semanal com os resultados das campanhas no período analisado.
+
+📄 *Relatório Semanal – [Nome da Empresa]*
+📆 *Período analisado:* [DD/MM/AAAA] a [DD/MM/AAAA]
+
+📢 *[Nome da Campanha]*
+🟢 *Status:* Ativo / 🔴 *Status:* Desativado / ⏸ *Status:* Pausado
+
+• [Métrica principal do objetivo]: [valor]
+• Custo por [resultado principal]: R$ [valor]
+• Alcance: [valor]
+• Impressões: [valor]
+• Frequência: [valor]
+• Cliques no link: [valor]
+• CPC – Clique no link: R$ [valor]
+• CTR – Taxa de cliques no link: [valor]%
+• CPM: R$ [valor]
+• Valor total investido: R$ [valor]
+
+(repetir o bloco 📢 para cada campanha)
+
+📊 *Totais da Semana*
+
+• [totais somados: resultados por tipo, alcance, impressões, cliques]
+• Valor total investido: R$ [valor]
+
+(o bloco acima, da saudação até os Totais, é o texto pronto para encaminhar ao cliente; repetir para cada cliente)
+
+━━━━━━━━━━━━━━━
+🔒 *Só para o Higor – [Nome da Empresa]*
+
+📈 *Semana vs semana anterior:* [o que subiu, o que caiu, com %]
+🧠 *Feedback*
+🟢 *Bom:* [...]
+🔴 *Ruim:* [...]
+🛠 *O que fazer esta semana:* [1 a 3 ações]
+💡 *Ideia de nova campanha:* [se fizer sentido]
+
+━━━━━━━━━━━━━━━
+📊 *Visão geral da Kobit na semana*
+
+• Clientes ativos: [n]
+• Total investido por todos os clientes: R$ [valor]
+• Melhor campanha da semana: [nome + motivo]
+• Campanha que mais precisa de atenção: [nome + motivo]
+
+⚠ *Alertas* (só se houver)
